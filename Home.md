@@ -1,1 +1,1 @@
-Welcome to the taobao wiki!
+[Coding style](coding-style)
